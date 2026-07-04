@@ -11,7 +11,9 @@ function ItemForm() {
   const [submitting, setSubmitting] = useState(false)
 
   const handleSubmit = async (e: React.FormEvent) => {
+    // Prevent the default form submission behavior.
     e.preventDefault()
+
     setSubmitError(null)
 
     // Client-side validation: name is required.
@@ -37,7 +39,9 @@ function ItemForm() {
 
   return (
     <section>
-      <h1 style={{ display: 'flex' }}>New Item</h1>
+      <header>
+        <h1 style={{ display: 'flex' }}>New Item</h1>
+      </header>
 
       <form onSubmit={handleSubmit} style={{ display: 'grid', gap: '1rem', maxWidth: 400 }}>
         <label style={{ display: 'grid', textAlign: 'left'  }}>
