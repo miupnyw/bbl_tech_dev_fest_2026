@@ -44,7 +44,7 @@ function ItemForm() {
       </header>
 
       <form onSubmit={handleSubmit} style={{ display: 'grid', gap: '1rem', maxWidth: 400 }}>
-        <label style={{ display: 'grid', textAlign: 'left'  }}>
+        <label style={{ display: 'flex', flexDirection: 'column', textAlign: 'left'  }}>
           Name
           <input
             value={name}
@@ -56,7 +56,7 @@ function ItemForm() {
           )}
         </label>
 
-        <label style={{ display: 'grid', textAlign: 'left' }}>
+        <label style={{ display: 'flex', flexDirection: 'column', textAlign: 'left' }}>
           Description
           <textarea
             value={description}
