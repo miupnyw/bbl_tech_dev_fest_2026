@@ -40,7 +40,7 @@ function ItemForm() {
       <h1 style={{ display: 'flex' }}>New Item</h1>
 
       <form onSubmit={handleSubmit} style={{ display: 'grid', gap: '1rem', maxWidth: 400 }}>
-        <label style={{ display: 'grid' }}>
+        <label style={{ display: 'grid', textAlign: 'left'  }}>
           Name
           <input
             value={name}
@@ -52,7 +52,7 @@ function ItemForm() {
           )}
         </label>
 
-        <label style={{ display: 'grid'}}>
+        <label style={{ display: 'grid', textAlign: 'left' }}>
           Description
           <textarea
             value={description}
@@ -61,7 +61,7 @@ function ItemForm() {
           />
         </label>
 
-        {submitError && <p style={{ color: 'crimson' }}>Error: {submitError}</p>}
+        {submitError && <p style={{ color: 'crimson', textAlign: 'left' }}>Error: {submitError}</p>}
 
         <div style={{ display: 'flex', gap: '0.5rem' }}>
           <button type="submit" disabled={submitting}>
